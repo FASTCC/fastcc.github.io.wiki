@@ -4,7 +4,9 @@ The purpose of this community to keep students updated with the new trends in th
 
 ### Join Us
 [Slack](https://fastcc.slack.com/) Have ideas for our session or doubts let us know!
+
 [Community Site](http://fastcc.github.io) Our community site.
+
 [Facebook Group](https://www.facebook.com/groups/190331324642009/) We are on social website!
 
 ### FAQs
