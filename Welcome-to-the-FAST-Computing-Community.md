@@ -1,4 +1,3 @@
-# Welcome to the FAST Computing Community
 The purpose of this community to keep students updated with the new trends in the field of computer science. There are certain things which are not included in our courses as a part of our degree and which are currently used by I.T experts. As a computer science graduate, we must be aware of such things. So, this community will introduce students with the new tools used in the industry and will help them to enhance their skills.
 
 ### FAQs
